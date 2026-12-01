@@ -45,3 +45,5 @@ El flujo de datos del ecosistema funciona de la siguiente manera:
 * `"alerta"`: Dispara de forma manual una rutina visual de emergencia (Icono de calavera).
 
 ---
+## Enlace drive para visualizar el proyecto realizado
+https://drive.google.com/drive/folders/1srF9bnS_LGKf166WPK28gpNTxfwf2KYa?usp=sharing
